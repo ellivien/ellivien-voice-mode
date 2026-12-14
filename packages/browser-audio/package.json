@@ -1,0 +1,12 @@
+{
+  "name": "@ellivien/browser-audio",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    "./capture": "./src/media-recorder-capture.js",
+    "./player": "./src/audio-element-player.js",
+    "./reusable-output": "./src/reusable-audio-output.js"
+  }
+}

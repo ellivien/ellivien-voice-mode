@@ -1,0 +1,34 @@
+{
+  "name": "ellivien-voice-mode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "description": "Provider-independent voice and optional VRM Presence for personal AI companion applications.",
+  "author": {
+    "name": "Ellivien",
+    "url": "https://github.com/ellivien"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ellivien/ellivien-voice-mode.git"
+  },
+  "homepage": "https://github.com/ellivien/ellivien-voice-mode#readme",
+  "bugs": {
+    "url": "https://github.com/ellivien/ellivien-voice-mode/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "audit:release-candidate": "node scripts/release-audit.mjs",
+    "audit:release": "node scripts/release-audit.mjs --release",
+    "demo": "node apps/demo/server.mjs",
+    "review:source": "node scripts/export-review.mjs",
+    "test": "node scripts/test.mjs"
+  }
+}

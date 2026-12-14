@@ -1,0 +1,155 @@
+.speech-rule-launch {
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f5f5f7;
+  color: #1f2937;
+  font: inherit;
+  cursor: pointer;
+}
+.speech-rule-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 10px;
+  padding-top: max(10px, env(safe-area-inset-top));
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 0;
+  background: transparent;
+  color: #2d2d2d;
+  color-scheme: light;
+}
+.speech-rule-dialog[open] {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.speech-rule-dialog::backdrop { background: rgba(0, 0, 0, 0.55); }
+.speech-rule-dialog {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+.speech-rule-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(520px, 100%);
+  height: min(84vh, calc(100dvh - 20px));
+  max-height: calc(100dvh - 20px);
+  overflow: hidden;
+  margin: auto 0;
+  padding: 16px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.24);
+}
+.speech-rule-title {
+  flex: 0 0 auto;
+  margin: 0 0 12px;
+  color: #1f2937;
+  font-size: 18px;
+}
+#tts-pronunciations-modal .speech-rule-title { margin-bottom: 6px; }
+.speech-rule-hint {
+  flex: 0 0 auto;
+  margin: 0 0 12px;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.speech-rule-list {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  overflow: auto;
+  margin-bottom: 10px;
+  padding-right: 2px;
+}
+.speech-rule-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 38px;
+  align-items: start;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fafafa;
+}
+#stt-corrections-modal .speech-rule-row {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr) 38px;
+}
+.speech-rule-row input {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.speech-rule-dialog button {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.speech-rule-dialog .speech-rule-delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+}
+.speech-rule-delete svg {
+  display: block;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.speech-rule-add {
+  flex: 0 0 auto;
+  width: 100%;
+  margin-bottom: 10px;
+  background: #f3f4f6;
+  color: #111827;
+}
+.speech-rule-tools {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.speech-rule-tools button { flex: 1; }
+.speech-rule-export { background: #e0f2fe; color: #075985; }
+.speech-rule-import { background: #ede9fe; color: #5b21b6; }
+.speech-rule-actions {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #f3f4f6;
+  background: white;
+}
+.speech-rule-actions button { padding: 10px 14px; }
+.speech-rule-close { background: #6b7280; color: white; }
+.speech-rule-save { background: #10a37f; color: white; }
+.speech-rule-status { margin: 0 0 8px; font-size: 13px; }
+.speech-rule-status:empty { display: none; }

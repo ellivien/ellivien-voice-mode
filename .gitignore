@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+release/
+*.log
+*.local
+
+# Never copy private companion material into this repository.
+private/
+reference-audio/
+private-assets/
