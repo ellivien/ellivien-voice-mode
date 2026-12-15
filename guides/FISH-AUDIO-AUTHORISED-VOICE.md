@@ -1,4 +1,4 @@
-# Hear your companion’s voice in the Ellivien beta
+# Create a Fish Audio voice clone for Ellivien Voice Mode
 
 > **Use only a voice you are authorised to use.** Do not copy or imitate a
 > ChatGPT, platform or provider voice, or any person’s voice, without explicit,
@@ -8,6 +8,10 @@
 You can try Voice Mode before you have a Fish Audio account. Follow this
 guide when you want spoken replies to use a particular voice. If
 you already have a private Fish voice you can use, start at step 3.
+
+For the same process with screenshots, demonstrations and more background,
+read the illustrated Ellivien article:
+[Give Your AI Companion a Voice You Can Keep](https://ellivien.blogspot.com/2026/11/give-your-ai-companion-voice-you-can.html).
 
 ## Set up your voice
 
