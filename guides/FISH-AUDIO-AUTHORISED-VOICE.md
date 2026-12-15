@@ -4,6 +4,11 @@
 > ChatGPT, platform or provider voice, or any person’s voice, without explicit,
 > informed permission for this particular synthetic-voice use. This guide does
 > not grant permission to clone any voice.
+>
+> Do not use recordings of ChatGPT Voice Output or any platform or provider
+> preset voice as cloning material; those voices are not licensed to users for
+> cloning or redistribution. Keep generated speech identifiable as AI-generated,
+> particularly when it is shared outside a private companion interface.
 
 You can try Voice Mode before you have a Fish Audio account. Follow this
 guide when you want spoken replies to use a particular voice. If
