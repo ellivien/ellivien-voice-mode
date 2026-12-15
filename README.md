@@ -7,7 +7,7 @@ controls for an existing app.
 
 **Trying Version 1?** Enter your companion’s name on first launch or
 keep the default, Aster. The first voice check takes two taps and uses no credentials. To hear a particular voice, connect
-your own Fish Audio account. [Beta test and feedback guide](guides/BETA-TEST.md) · [Fish Audio setup and first listening check](guides/FISH-AUDIO-AUTHORISED-VOICE.md)
+your own Fish Audio account. [Beta test and feedback guide](guides/BETA-TEST.md) · [Create a Fish Audio voice clone and connect it](guides/FISH-AUDIO-AUTHORISED-VOICE.md)
 
 ## Run the demo
 
@@ -64,6 +64,13 @@ Version 1 uses local Whisper for real microphone transcription, so recorded
 audio does not need to be sent to a paid transcription service. The included
 offline demonstration uses a synthetic transcript until a host wires the local
 runtime. [Local Whisper setup](docs/LOCAL-WHISPER.md)
+
+If you have not yet created a voice for spoken replies, follow the
+[Fish Audio voice-cloning and connection guide](guides/FISH-AUDIO-AUTHORISED-VOICE.md).
+It covers authorised source audio, creating a private clone, finding its voice
+ID, keeping the API key server-side and connecting it to Voice Mode. An
+[illustrated Ellivien walkthrough](https://ellivien.blogspot.com/2026/11/give-your-ai-companion-voice-you-can.html)
+is also available.
 
 The response and voice stages can be enabled independently. The blank example
 configuration keeps the built-in demo behaviour. The loopback development
